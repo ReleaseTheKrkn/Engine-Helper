@@ -1,0 +1,90 @@
+{
+    "menu_id": "engine_helper_options",
+    "parent_menu_id": "blt_options",
+    "title": "engine_helper_menu_title",
+    "description": "engine_helper_menu_desc",
+    "items": [
+        {
+            "type": "multiple_choice",
+            "id": "engine_helper_color_mode",
+            "title": "engine_helper_color_mode_title",
+            "description": "engine_helper_color_mode_desc",
+            "callback": "EngineHelperSetColorMode",
+            "value": "waypoint_color_mode",
+            "default_value": "hud",
+            "items": [
+                "engine_helper_color_mode_hud",
+                "engine_helper_color_mode_custom"
+            ],
+            "item_values": [
+                "hud",
+                "custom"
+            ],
+            "localized_items": true,
+            "priority": 50
+        },
+        {
+            "type": "divider",
+            "size": 16,
+            "priority": 45
+        },
+        {
+            "type": "slider",
+            "id": "engine_helper_color_red",
+            "title": "engine_helper_color_red_title",
+            "description": "engine_helper_color_red_desc",
+            "callback": "EngineHelperSetRed",
+            "value": "waypoint_color_red",
+            "default_value": 0,
+            "min": 0,
+            "max": 255,
+            "step": 1,
+            "show_value": true,
+            "display_precision": 0,
+            "priority": 40
+        },
+        {
+            "type": "slider",
+            "id": "engine_helper_color_green",
+            "title": "engine_helper_color_green_title",
+            "description": "engine_helper_color_green_desc",
+            "callback": "EngineHelperSetGreen",
+            "value": "waypoint_color_green",
+            "default_value": 255,
+            "min": 0,
+            "max": 255,
+            "step": 1,
+            "show_value": true,
+            "display_precision": 0,
+            "priority": 30
+        },
+        {
+            "type": "slider",
+            "id": "engine_helper_color_blue",
+            "title": "engine_helper_color_blue_title",
+            "description": "engine_helper_color_blue_desc",
+            "callback": "EngineHelperSetBlue",
+            "value": "waypoint_color_blue",
+            "default_value": 0,
+            "min": 0,
+            "max": 255,
+            "step": 1,
+            "show_value": true,
+            "display_precision": 0,
+            "priority": 20
+        },
+        {
+            "type": "divider",
+            "size": 16,
+            "priority": 18
+        },
+        {
+            "type": "button",
+            "id": "engine_helper_reset",
+            "title": "engine_helper_reset_title",
+            "description": "engine_helper_reset_desc",
+            "callback": "EngineHelperResetSettings",
+            "priority": 16
+        }
+    ]
+}

@@ -1,0 +1,42 @@
+{
+    "name": "Engine Helper",
+    "description": "Marks the correct engine on Big Oil - Day 2 with an outline and a waypoint once you reach the lab.",
+    "author": "Kraken",
+    "version": "1.0",
+    "blt_version": 2,
+    "image": "images/engine_helper_icon.png",
+    "hooks": [
+        {
+            "hook_id": "core/lib/managers/mission/coremissionscriptelement",
+            "script_path": "lua/mission.lua"
+        },
+        {
+            "hook_id": "lib/managers/objectivesmanager",
+            "script_path": "lua/objectives.lua"
+        },
+        {
+            "hook_id": "lib/managers/dialogmanager",
+            "script_path": "lua/dialog.lua"
+        },
+        {
+            "hook_id": "lib/units/interactions/interactionext",
+            "script_path": "lua/pickup.lua"
+        },
+        {
+            "hook_id": "lib/managers/playermanager",
+            "script_path": "lua/carryspawn.lua"
+        },
+        {
+            "hook_id": "lib/managers/hudmanagerpd2",
+            "script_path": "lua/hud.lua"
+        },
+        {
+            "hook_id": "lib/setups/gamesetup",
+            "script_path": "lua/update.lua"
+        },
+        {
+            "hook_id": "lib/managers/menumanager",
+            "script_path": "lua/menu.lua"
+        }
+    ]
+}

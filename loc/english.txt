@@ -1,0 +1,20 @@
+{
+    "engine_helper_menu_title": "Engine Helper",
+    "engine_helper_menu_desc": "Settings for the marker on the correct engine on Big Oil - Day 2. Works when you play solo or host.",
+    "engine_helper_color_mode_title": "Waypoint Color",
+    "engine_helper_color_mode_desc": "Follow HUD uses the same colors as your other waypoints, whether you use the normal HUD or a HUD mod. Custom RGB uses the color from the sliders below.",
+    "engine_helper_color_mode_hud": "Follow HUD (Default)",
+    "engine_helper_color_mode_custom": "Custom RGB",
+    "engine_helper_color_red_title": "Custom Red",
+    "engine_helper_color_red_desc": "How much red is in the Custom RGB color (0-255).",
+    "engine_helper_color_green_title": "Custom Green",
+    "engine_helper_color_green_desc": "How much green is in the Custom RGB color (0-255).",
+    "engine_helper_color_blue_title": "Custom Blue",
+    "engine_helper_color_blue_desc": "How much blue is in the Custom RGB color (0-255).",
+    "engine_helper_reset_title": "Reset to Defaults",
+    "engine_helper_reset_desc": "Put every Engine Helper setting back to its default. You will be asked to confirm.",
+    "engine_helper_reset_confirm_title": "Reset to Defaults?",
+    "engine_helper_reset_confirm_text": "Every Engine Helper setting will go back to its default value. This cannot be undone.",
+    "engine_helper_reset_confirm_yes": "Reset",
+    "engine_helper_reset_confirm_no": "Cancel"
+}
